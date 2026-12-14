@@ -1,0 +1,7 @@
+name: finan_tech
+description: Gerenciador financeiro desenvolvido em Dart para o Desafio 3.
+version: 1.0.0
+publish_to: 'none'
+
+environment:
+  sdk: '>=3.0.0 <4.0.0'
